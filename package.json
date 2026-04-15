@@ -1,0 +1,22 @@
+{
+  "name": "effect-workflow-sqlite-locking-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "worker": "tsx src/worker.ts",
+    "client": "tsx src/client.ts",
+    "repro": "tsx src/repro.ts"
+  },
+  "dependencies": {
+    "@effect/cluster": "0.58.0",
+    "@effect/sql-sqlite-node": "0.52.0",
+    "@effect/workflow": "0.18.0",
+    "effect": "3.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.7.2",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}
